@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #15274b; background: #edf5fb; font: 1rem/1.45 system-ui, sans-serif; }
+main { padding: 18px; }
+h1 { font-size: clamp(1.4rem, 4vw, 2rem); margin: 0 0 12px; }
+.viewer-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+.viewer-controls label { display: grid; gap: 5px; }
+select, a { min-height: 38px; padding: 6px; color: inherit; font: inherit; }
+.frame-scroll { overflow: auto; background: #d7e1ec; border: 1px solid #9cb4cb; }
+iframe { display: block; background: white; border: 0; }

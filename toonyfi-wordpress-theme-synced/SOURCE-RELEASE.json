@@ -1,0 +1,9 @@
+{
+  "release": "toonyfi-source-preserving-2026-12-09-v1",
+  "sourceOfTruth": "staging-frontend-bundle",
+  "frontendStack": ["HTML5", "CSS3", "Vanilla ES modules", "WebP", "PNG", "SVG"],
+  "wordpressWrapper": "thin-php-shell",
+  "routesPreserved": ["/", "/cart/", "/checkout/", "/contact/", "/faqs/", "/legal/", "/legal/privacy/", "/legal/terms/", "/legal/custom-artwork/", "/legal/payments/", "/legal/shipping-returns/"],
+  "backendIntegration": "adapter-boundary-only",
+  "changePolicy": "All visual changes must be made to the shared staging bundle and released with a new identifier."
+}

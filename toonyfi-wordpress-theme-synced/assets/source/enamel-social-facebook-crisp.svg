@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#1d5089"/>
+      <stop offset=".43" stop-color="#102f63"/>
+      <stop offset="1" stop-color="#07183b"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".2" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e8f0fa"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(.45 1.1)" fill="#9ab5d2" stroke="#9ab5d2" stroke-width="4.4"><path d="M80 299.3V512h116V299.3h86.5l18-97.8H196v-34.6c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4.4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8z" transform="translate(13.6 7) scale(.064)" vector-effect="non-scaling-stroke"/></g>
+  <g fill="url(#rim)" stroke="url(#rim)" stroke-width="4.4"><path d="M80 299.3V512h116V299.3h86.5l18-97.8H196v-34.6c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4.4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8z" transform="translate(13.6 7) scale(.064)" vector-effect="non-scaling-stroke"/></g>
+  <g fill="url(#ink)" stroke="#102a54" stroke-width=".34"><path d="M80 299.3V512h116V299.3h86.5l18-97.8H196v-34.6c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4.4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8z" transform="translate(13.6 7) scale(.064)" vector-effect="non-scaling-stroke"/></g>
+</svg>

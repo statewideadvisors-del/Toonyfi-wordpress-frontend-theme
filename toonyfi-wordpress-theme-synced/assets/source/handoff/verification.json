@@ -1,0 +1,140 @@
+[
+  {
+    "route": "/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/cart/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/checkout/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/review-order/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/payment/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/order-confirmation/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/order-tracking/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/contact/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/faqs/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/legal/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/legal/privacy/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/legal/terms/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/legal/shipping-returns/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/legal/custom-artwork/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/legal/payments/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/404.html",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/emails/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/emails/order-confirmation/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/emails/payment-retry/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/emails/order-shipped/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/emails/order-canceled/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/emails/refund-issued/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  },
+  {
+    "route": "/emails/support-received/",
+    "resized": 7,
+    "transitionWidths": 10,
+    "presets": 5
+  }
+]

@@ -1,0 +1,70 @@
+@import url("../contact-review/fonts/toonyfi-fonts.css");
+.contact-mobile-render{display:none}
+@media(max-width:650px){
+html:not(.tfe-design) body:has(#extraPages:not([hidden]) [data-screen="contact"]:not([hidden])) .approved-header,
+html:not(.tfe-design) #extraPages [data-screen="contact"]>:is(.approved-contact,.approved-footer){display:none!important}
+html:not(.tfe-design) #extraPages [data-screen="contact"]{padding:0;margin:0;width:100%;max-width:none}
+html:not(.tfe-design) #extraPages .contact-mobile-render{position:relative;display:block;width:100%;container-type:inline-size}
+.contact-mobile-render>img{display:block;width:100%;height:auto}
+#extraPages .contact-mobile-render .cm-form{display:contents}
+#extraPages .contact-mobile-render :is(.cm-hit,.cm-menu,.cm-input){position:absolute;box-sizing:border-box;margin:0;min-width:0;min-height:0;max-width:none;max-height:none;border:0;box-shadow:none}
+#extraPages .contact-mobile-render .cm-hit{display:block;background:transparent;padding:0;cursor:pointer}
+#extraPages .contact-mobile-render .cm-input{font:600 clamp(12px,3.3cqw,20px)/1.1 "Trebuchet MS",sans-serif;color:#101950;padding:0 2.2cqw;border-radius:4px;background:transparent;resize:none;appearance:none}
+#extraPages .contact-mobile-render textarea.cm-input{padding-top:.8cqw}
+#extraPages .contact-mobile-render select:invalid{color:transparent}
+#extraPages .contact-mobile-render select option{color:#101950}
+#extraPages .contact-mobile-render :is(input,textarea):is(:focus,:not(:placeholder-shown)),#extraPages .contact-mobile-render select:valid{background:#f9fbff}
+.contact-mobile-render :focus-visible{outline:2px solid #0076ed;outline-offset:1px}
+.cm-menu summary{cursor:pointer;display:block;width:100%;height:100%;list-style:none}
+.cm-menu summary::-webkit-details-marker{display:none}
+.cm-menu[open]{z-index:12}
+.cm-menu nav{position:absolute;right:6px;top:90%;display:grid;min-width:140px;padding:8px;background:white;border-radius:12px;box-shadow:0 3px 12px #173e6c33}
+.cm-menu nav a{padding:10px;color:#07134b;font-weight:bold}
+}
+
+@media(max-width:650px){
+  .contact-mobile-render .cm-menu[open] nav{
+    right:8px;top:96%; min-width:156px;padding:6px;
+    background:#fff;border:1px solid #b7ddf4;border-radius:16px;
+    box-shadow:0 9px 24px #083b6733,0 2px 6px #083b671c;
+  }
+  .contact-mobile-render .cm-menu nav a{
+    display:flex;align-items:center;min-height:44px;
+    padding:0 14px;border-radius:10px;text-decoration:none;
+    color:#0a1953;font:700 16px/1.2 ToonyfiText,sans-serif;
+  }
+  .contact-mobile-render .cm-menu nav a[aria-current="page"]{
+    background:#ebf7ff;color:#074888;font:normal 22px/1.2 ToonyfiDisplay,ToonyfiText,sans-serif;
+  }
+  .contact-mobile-render .cm-menu nav a:is(:focus-visible,:hover){background:#e1f3ff}
+}
+
+@font-face{
+  font-family:ToonyfiMenuDisplay;
+  src:url("../contact-review/fonts/ToonyfiMenuDisplay.woff") format("woff");
+  font-display:swap;
+}
+@media(max-width:650px){
+  .contact-mobile-render .cm-menu[open] nav{
+    box-sizing:border-box;width:min(312px,calc(100vw - 24px));min-width:0;
+    height:min(438px,calc(100dvh - 68px));overflow:auto;
+    padding:12px;gap:8px;align-content:start;
+  }
+  #extraPages .contact-mobile-render .cm-menu nav a {
+    box-sizing:border-box;min-height:74px;padding:12px 22px;
+    color:#074888;font:normal 35.2px/1.2 ToonyfiMenuDisplay,ToonyfiText,sans-serif;
+    background:transparent;
+  }
+  html:has(body.extra-mode #extraPages [data-screen="contact"]:not([hidden])) {
+    background-color:#83dcfd;
+  }
+  .contact-mobile-render::before {
+    content:"";position:absolute;inset:0 0 auto;height:5px;
+    background:linear-gradient(to bottom,#83dcfd,rgba(131,220,253,0));
+    pointer-events:none;
+  }
+}
+
+@media (max-width:650px) {
+    #extraPages .cm-menu .cm-page-link svg { display:block; flex:none; pointer-events:none; }
+}

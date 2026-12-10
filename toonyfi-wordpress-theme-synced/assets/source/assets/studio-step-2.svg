@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="rim" x1=".11" y1="0" x2=".9" y2="1">
+      <stop stop-color="#fff"/><stop offset=".45" stop-color="#eff5ff"/><stop offset="1" stop-color="#b3c7e5"/>
+    </linearGradient>
+    <linearGradient id="enamel" x1=".17" y1="0" x2=".8" y2="1">
+      <stop stop-color="#74caff"/><stop offset=".42" stop-color="#2475e6"/><stop offset="1" stop-color="#173a93"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="34.8" r="26" fill="#173a93" opacity=".75"/>
+  <circle cx="32" cy="31.7" r="27.1" fill="url(#rim)" stroke="#173a93" stroke-width="1.3"/>
+  <circle cx="32" cy="31.7" r="23" fill="url(#enamel)" stroke="#173a93" stroke-opacity=".57"/>
+  <path d="M15.8 25a17.9 17.9 0 0 1 11-10.2" fill="none" stroke="white" stroke-opacity=".58" stroke-width="2" stroke-linecap="round"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 26c0-4 3.5-7 8-7s8 3 8 7c0 3-2.6 5.6-5.7 8.2L24 44h16" stroke="#173a93" stroke-width="7.7" transform="translate(0 1)" opacity=".85"/>
+    <path d="M24 26c0-4 3.5-7 8-7s8 3 8 7c0 3-2.6 5.6-5.7 8.2L24 44h16" stroke="#fff" stroke-width="5.4"/>
+  </g>
+</svg>

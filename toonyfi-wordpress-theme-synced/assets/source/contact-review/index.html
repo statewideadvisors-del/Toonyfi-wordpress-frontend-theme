@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+if (window.matchMedia('(max-width:650px)').matches) {
+    location.replace('../?page=contact');
+}
+</script>
+<title>Toonyfi Contact Us design review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e8f3f9;color:#07135b;font:15px system-ui,sans-serif;height:100dvh;display:flex;flex-direction:column}
+nav{display:flex;justify-content:center;gap:6px;padding:8px;flex-wrap:wrap;background:white}
+nav button{border:1px solid #9ec7df;border-radius:18px;background:white;color:inherit;padding:6px 12px;cursor:pointer;font:inherit}
+nav button[aria-pressed=true]{background:#07135b;color:white}
+main{flex:1;overflow:auto;min-height:0}
+iframe{display:block;margin:auto;width:100%;height:100%;border:0;background:white}
+@media(max-width:650px){body>nav{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Review viewport"><button data-width="auto" aria-pressed="true">Auto</button><button data-width="1440" aria-pressed="false">Desktop</button><button data-width="768" aria-pressed="false">Tablet</button><button data-width="390" aria-pressed="false">Mobile</button></nav>
+<main><iframe title="Toonyfi storefront" src="../?page=contact"></iframe></main>
+<script src="review-frame.js"></script>
+</body>
+</html>
