@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Customize a Toonyfi product with your photo and cartoon style.">
+  <title>Customize Your Product | Toonyfi</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="commerce.css">
+  <script src="commerce-store.js" defer></script>
+  <script src="commerce-pages.js" defer></script>
+</head>
+<body class="commerce-page" data-commerce="product">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header commerce-header">
+    <a class="logo-image" href="index.html" aria-label="Toonyfi home"><img src="toonyfi-logo.svg" alt="Toonyfi.com"></a>
+    <nav aria-label="Primary" class="commerce-header-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="faq.html">FAQs</a>
+    </nav>
+    <nav aria-label="Shopping" class="commerce-header-links commerce-account-links">
+      <a href="account.html">Account</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+  <main id="main-content" class="subpage commerce-main">
+    <section class="page-heading">
+      <h1><span data-product-title>Customize Your Product</span></h1>
+      <p>Turn a favorite photo into personalized apparel.</p>
+    </section>
+    <section class="suite-card commerce-product">
+      <img class="commerce-product-photo" src="assets/hero-shirt-row.webp" width="768" height="384" alt="Examples of cartoon artwork printed on custom T-shirts">
+      <div class="commerce-cap-sample" data-cap-sample role="img" aria-label="Illustration of a charcoal cap" hidden></div>
+      <div>
+        <h2>Choose your color</h2>
+        <p data-product-description></p>
+        <p class="commerce-reference"><span data-product-price></span> <small>staging price</small></p>
+        <form data-product-form>
+          <label for="product-color">Product color</label>
+          <select id="product-color" name="product" required></select>
+          <div class="commerce-actions">
+            <button class="primary commerce-primary" type="submit">Personalize This Item</button>
+            <a href="shop.html">Back to Shop</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="logo-image footer-logo" href="index.html"><img src="toonyfi-logo.svg" alt="Toonyfi.com"></a>
+    <div class="footer-icons" aria-hidden="true">⌂　✉　?　⌯　♡　◎　　◎　f　ℙ　𝕏</div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="faq.html">FAQs</a> · <a href="contact.html">Contact</a> · <a href="site-pages.html#policies">Legal</a> · <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="payments">Card · PayPal · Apple Pay · Google Pay</div>
+  </footer>
+</body>
+</html>

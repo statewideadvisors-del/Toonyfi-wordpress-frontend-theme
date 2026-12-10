@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Complete payment for your personalized Toonyfi order.">
+  <title>Payment | Toonyfi</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="commerce.css">
+  <script src="commerce-store.js" defer></script>
+  <script src="commerce-pages.js" defer></script>
+</head>
+<body class="commerce-page" data-commerce="payment">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header commerce-header">
+    <a class="logo-image" href="index.html" aria-label="Toonyfi home"><img src="toonyfi-logo.svg" alt="Toonyfi.com"></a>
+    <nav aria-label="Primary" class="commerce-header-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="faq.html">FAQs</a>
+    </nav>
+    <nav aria-label="Shopping" class="commerce-header-links commerce-account-links">
+      <a href="account.html">Account</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+  <main id="main-content" class="subpage commerce-main">
+    <section class="page-heading">
+      <h1><span aria-hidden="true">💳</span> Payment</h1>
+      <p>Simulated payment. Use a test outcome to continue.</p>
+    </section>
+    <ol class="commerce-progress" data-commerce-progress aria-label="Checkout progress"></ol>
+    <section class="suite-card commerce-empty" data-stage-empty>
+      <h2>Review your order first</h2>
+      <p>Review the current cart and delivery details before testing payment.</p>
+      <a class="commerce-secondary" href="checkout.html">Go to Checkout</a>
+    </section>
+    <div class="commerce-grid" data-stage-content hidden>
+      <section class="suite-card">
+        <h2>Payment Information</h2>
+        <form data-payment-form>
+          <fieldset class="commerce-payment">
+            <legend>Test Payment Result</legend>
+            <label><input type="radio" name="result" value="approve" checked> Approve demo order</label>
+            <label><input type="radio" name="result" value="decline"> Simulate a declined payment</label>
+          </fieldset>
+          <div class="commerce-actions">
+            <button class="primary commerce-primary" type="submit" id="place-order">Place Demo Order</button>
+            <a href="review.html">Back to Review</a>
+          </div>
+        </form>
+        <p class="commerce-status" data-status role="status" aria-live="polite"></p>
+      </section>
+      <aside class="suite-card commerce-summary" data-order-summary aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Order Summary</h2>
+        <dl>
+          <div><dt>Subtotal (<span data-summary-count>0 items</span>)</dt><dd data-summary-subtotal>$0.00</dd></div>
+          <div><dt>Shipping and tax</dt><dd>Pending live checkout</dd></div>
+          <div class="commerce-total"><dt>Demo total</dt><dd data-summary-total>$0.00</dd></div>
+        </dl>
+        <ul class="commerce-summary-items" data-summary-items></ul>
+      </aside>
+    </div>
+  </main>
+  <footer>
+    <a class="logo-image footer-logo" href="index.html"><img src="toonyfi-logo.svg" alt="Toonyfi.com"></a>
+    <div class="footer-icons" aria-hidden="true">⌂　✉　?　⌯　♡　◎　　◎　f　ℙ　𝕏</div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="faq.html">FAQs</a> · <a href="contact.html">Contact</a> · <a href="site-pages.html#policies">Legal</a> · <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="payments">Card · PayPal · Apple Pay · Google Pay</div>
+  </footer>
+</body>
+</html>

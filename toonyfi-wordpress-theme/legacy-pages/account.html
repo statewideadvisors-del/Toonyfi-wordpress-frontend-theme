@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="View your Toonyfi account and order status.">
+  <title>Your Account | Toonyfi</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="commerce.css">
+  <script src="commerce-store.js" defer></script>
+  <script src="commerce-pages.js" defer></script>
+</head>
+<body class="commerce-page" data-commerce="account">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header commerce-header">
+    <a class="logo-image" href="index.html" aria-label="Toonyfi home"><img src="toonyfi-logo.svg" alt="Toonyfi.com"></a>
+    <nav aria-label="Primary" class="commerce-header-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="faq.html">FAQs</a>
+    </nav>
+    <nav aria-label="Shopping" class="commerce-header-links commerce-account-links">
+      <a href="account.html" aria-current="page">Account</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+  <main id="main-content" class="subpage commerce-main">
+    <section class="page-heading">
+      <h1>Your Account</h1>
+      <p>View your recent demo order from this browser session.</p>
+    </section>
+    <section class="suite-card commerce-empty" data-stage-empty>
+      <h2>No demo order yet</h2>
+      <p>Place a demo order to see it in this session. Live account history will be enabled when sign-in is connected.</p>
+      <a class="commerce-secondary" href="shop.html">Browse Products</a>
+    </section>
+    <section class="suite-card commerce-empty" data-stage-content hidden>
+      <h2>Recent Demo Order</h2>
+      <p class="commerce-reference" data-order-reference></p>
+      <div class="commerce-actions">
+        <a class="primary commerce-primary" href="confirmation.html">Order Details</a>
+        <a class="commerce-secondary" href="tracking.html">Track Order</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="logo-image footer-logo" href="index.html"><img src="toonyfi-logo.svg" alt="Toonyfi.com"></a>
+    <div class="footer-icons" aria-hidden="true">⌂　✉　?　⌯　♡　◎　　◎　f　ℙ　𝕏</div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="faq.html">FAQs</a> · <a href="contact.html">Contact</a> · <a href="site-pages.html#policies">Legal</a> · <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="payments">Card · PayPal · Apple Pay · Google Pay</div>
+  </footer>
+</body>
+</html>

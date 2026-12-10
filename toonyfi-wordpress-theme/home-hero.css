@@ -1,0 +1,150 @@
+.home-page {
+  background-color: #fff;
+  background-image: linear-gradient(180deg, #9ddff5, #eaf9ff 370px, #fff 680px);
+}
+
+.home-hero {
+  --sticker-ink: #0a1a55;
+  display: grid;
+  grid-template-columns: minmax(0, .98fr) minmax(0, 1.02fr);
+  grid-template-areas:
+    "title people"
+    "copy people"
+    "tees people";
+  gap: clamp(.5rem, 1.3vw, 1rem) clamp(.7rem, 2vw, 2rem);
+  align-items: center;
+  padding: 0 clamp(1rem, 3vw, 2rem);
+}
+
+.home-hero-title {
+  position: relative;
+  grid-area: title;
+  align-self: end;
+  isolation: isolate;
+}
+
+.home-hero-title h1 {
+  margin: 0;
+  color: var(--sticker-ink);
+  font: 800 clamp(2rem, 3.65vw, 3.25rem)/.94 "Baloo 2", Nunito, sans-serif;
+  letter-spacing: -.035em;
+  -webkit-text-stroke: .135em white;
+  paint-order: stroke fill;
+  filter: drop-shadow(0 3px 0 #68b5eb) drop-shadow(0 4px 5px #1c68ac30);
+}
+
+.home-hero-title h1 span {
+  display: block;
+}
+
+.home-hero-star {
+  position: absolute;
+  inset: -.85rem -.5rem auto auto;
+  z-index: -1;
+  color: #ffc525;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  line-height: 1;
+  -webkit-text-stroke: 2px #fff;
+  paint-order: stroke fill;
+  transform: rotate(13deg);
+}
+
+.home-hero-copy {
+  grid-area: copy;
+  padding-inline-start: .1rem;
+}
+
+.home-hero-gift {
+  max-width: 28ch;
+  margin: 0;
+  color: var(--sticker-ink);
+  font: 800 clamp(1.12rem, 2.3vw, 1.65rem)/1.06 "Baloo 2", Nunito, sans-serif;
+}
+
+.home-hero-perks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .8rem;
+  margin: .55rem 0 0;
+  padding: 0;
+  color: #943328;
+  font-size: clamp(.85rem, 1.4vw, 1rem);
+  font-weight: 800;
+  line-height: 1.25;
+  list-style: none;
+}
+
+.home-hero-perks li::before {
+  content: "✓" / "";
+  margin-inline-end: .3rem;
+  color: #1854a7;
+}
+
+.home-hero-people,
+.home-hero-tees {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.home-hero-people {
+  grid-area: people;
+  filter: drop-shadow(0 10px 13px #20456e1c);
+}
+
+.home-hero-tees {
+  grid-area: tees;
+  align-self: start;
+  max-width: 23.5rem;
+  filter: drop-shadow(0 8px 7px #153c641f);
+}
+
+.home-page .builder {
+  margin-top: clamp(1.6rem, 4vw, 3.2rem);
+}
+
+.home-page #drawer-item { max-height: 44vh; overflow: auto; }
+.home-page #drawer-item p { margin: .3rem 0; }
+.home-page .cart-drawer { overflow-y: auto; }
+.home-page .preview.ready { height: auto; min-height: 174px; padding: 10px; }
+.home-page .mockup-cap { height: 66px; border-radius: 50% 50% 18% 18% / 60% 60% 20% 20%; }
+.home-page .mockup-cap::before { content: none; }
+.home-page .mockup-cap::after {
+  z-index: auto;
+  inset: auto -12px 0 auto;
+  width: 46px;
+  height: 15px;
+  border-radius: 0 75% 62% 30%;
+  transform: rotate(6deg);
+}
+
+@media (max-width: 580px) {
+  .home-hero {
+    grid-template-columns: minmax(0, .97fr) minmax(0, 1.03fr);
+    grid-template-areas:
+      "title title"
+      "copy people"
+      "tees people";
+    gap: .55rem .65rem;
+  }
+
+  .home-hero-title h1 {
+    font-size: clamp(1.85rem, 8.9vw, 2.72rem);
+  }
+
+  .home-hero-star {
+    inset: .2rem .15rem auto auto;
+  }
+
+  .home-hero-people {
+    align-self: center;
+  }
+
+  .home-hero-gift {
+    font-size: 1.02rem;
+  }
+
+  .home-hero-perks {
+    font-size: .8rem;
+  }
+}
